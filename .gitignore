@@ -1,0 +1,18 @@
+# Solutions (réservées au formateur)
+solutions/
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+*.tfvars
+!terraform.tfvars.example
+.terraform.lock.hcl
+
+# Slides build
+node_modules/
+slides.html
+
+# OS
+.DS_Store
